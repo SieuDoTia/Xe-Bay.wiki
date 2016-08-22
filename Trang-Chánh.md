@@ -1,0 +1,30 @@
+# Xe Bay
+Đây là phim dài 60 giây cho làm giới thiệu cho phim. Tôi rút ý kiến nguồn gốc cho dự án này từ video này:
+https://www.youtube.com/watch?v=8W_9dSVEwoA
+Kiểu tôi làm có một chiếc xe bay dũ xe bạn đi coi phim và cuộc phiêu lưu bay đến nơi chiếu phim. 
+
+## Kịch Họa
+Xem thử nếu bạn có thể hiễu câu chuyện này:
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/00.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/01.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/02.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/03.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/04.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/05.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/06.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/07.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/08.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/09.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/10.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/11.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/12.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/13.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/14.png)
+
+
+
+
+
+
+
+
