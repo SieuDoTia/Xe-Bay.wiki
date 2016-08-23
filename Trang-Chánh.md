@@ -13,7 +13,7 @@ Xem thử nếu bạn có thể được hiễu câu chuyện này:
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/04a.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/05a.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/06.png)
-Chưa vẽ xong
+
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/07.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/08.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/09.png)
