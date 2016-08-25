@@ -1,6 +1,8 @@
 # Xe Bay
 Đây là phim dài 60 giây cho làm giới thiệu cho phim trong  rạp. Tôi rút ý kiến nguồn gốc cho dự án này từ video này:
 https://www.youtube.com/watch?v=8W_9dSVEwoA
+Chất lượng video ở trên không tốt mấy, xem ảnh ví dụ ở dưới
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Ảnh%20Mẫu.jpg)
 
 Kiểu tôi làm có một chiếc xe bay dũ xe bạn đi coi phim và cuộc phiêu lưu bay đến nơi chiếu phim. 
 
