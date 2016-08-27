@@ -1,5 +1,5 @@
 # Xe Bay
-Đây là phim dài 60 giây cho làm giới thiệu cho phim trong  rạp. Tôi rút ý kiến nguồn gốc cho dự án này từ video này:
+Đây là phim dài 60 giây cho làm giới thiệu cho phim trong  rạp. Tôi rút ý kiến nguồn gốc cho dự án này từ video này (năm ~1994):
 https://www.youtube.com/watch?v=8W_9dSVEwoA
 Chất lượng video ở trên không tốt mấy, xem ảnh ví dụ ở dưới
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Ảnh%20Mẫu.jpg)
@@ -17,6 +17,8 @@ Xem thử nếu bạn có thể được hiễu câu chuyện này:
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/06.png)
 
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/07.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/07b.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/07c.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/08.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/09.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/10.png)
@@ -26,7 +28,6 @@ Xem thử nếu bạn có thể được hiễu câu chuyện này:
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/14.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/15.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/16.png)
-
 
 
 
