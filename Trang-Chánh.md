@@ -22,14 +22,14 @@ Xem thử nếu bạn có thể được hiễu câu chuyện này:
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/08.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/09.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/10.png)
-![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/10b.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/11.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/11b.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/11c.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/12.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/13.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/14.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/15.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/16.png)
-
 
 
 
