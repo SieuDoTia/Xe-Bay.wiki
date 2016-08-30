@@ -4,7 +4,11 @@ https://www.youtube.com/watch?v=8W_9dSVEwoA
 Chất lượng video ở trên không tốt mấy, xem ảnh ví dụ ở dưới
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Ảnh%20Mẫu.jpg)
 
-Kiểu tôi làm có một chiếc xe bay dũ xe bạn đi coi phim và cuộc phiêu lưu bay đến nơi chiếu phim. 
+Kiểu tôi làm có một chiếc xe bay dũ xe bạn đi coi phim và cuộc phiêu lưu bay đến nơi chiếu phim.
+
+Có bài dạy làm nhân vật xe kiểu Pixar ở đẫy:
+https://www.youtube.com/watch?v=PMf6PjVXRtc
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/DạyLàmTàuNgầmPixar.png)
 
 ## Kịch Họa
 Xem thử nếu bạn có thể được hiễu câu chuyện này:
@@ -33,5 +37,4 @@ Xem thử nếu bạn có thể được hiễu câu chuyện này:
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/14.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/15.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/16.png)
-
 
