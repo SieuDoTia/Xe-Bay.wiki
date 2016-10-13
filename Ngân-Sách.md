@@ -1,7 +1,9 @@
 ## Họa Sĩ
 Tổng Cộng 1500$
 
-• MarcoD 300$-500$
+• MarcoD 300$-500$ cho 150-200 nhà cao tầng kiểu tương lai
+• shontoloyo??? cho làm nhân vật xe <-- chưa hỏi người này
+
 
 ## Kết Xuất ở http://render.st
 **• 6 giờ/bức ảnh x 24 bức ảnh/giây x 60 giây = 6 giờ/bức ảnh x 1440 bức ảnh = 8640 giờ**
