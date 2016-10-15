@@ -2,6 +2,11 @@
 Tổng Cộng 1500$
 
 • MarcoD 300$-500$ cho 150-200 nhà cao tầng kiểu tương lai
+
+ - trả 58€ rồi
+
+• LRosario ??$ làm xem bay
+
 • shontoloyo??? cho làm nhân vật xe <-- chưa hỏi người này
 
 
