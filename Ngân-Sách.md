@@ -3,7 +3,7 @@ Tổng Cộng 1500$
 
 • MarcoD 300$-500$ cho 150-200 nhà cao tầng kiểu tương lai
 
- - trả 58€ rồi
+ - trả 58€ rồi (2016-10-14)
 
 • LRosario ??$ làm xem bay
 
