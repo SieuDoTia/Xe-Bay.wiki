@@ -1,12 +1,11 @@
 ## Họa Sĩ
 Tổng Cộng 1500$
 
-• MarcoD 300$-500$ cho 150-200 nhà cao tầng kiểu tương lai
+• MarcoD 300$-500$ cho 150-200 nhà cao tầng kiểu tương lai khoa học diễn tượng
+ - trả 58€ rồi (2016-10-14)  2500 bàt
+ - trả 64,52€ rồi (2016-11-20)  2500 bàt
 
- - trả 58€ rồi (2016-10-14)
-
-• LRosario ??$ làm xem bay
-
+• LRosario ??$ làm xem bay - không trả lời, chắc không chịu làm
 • shontoloyo??? cho làm nhân vật xe <-- chưa hỏi người này
 
 
