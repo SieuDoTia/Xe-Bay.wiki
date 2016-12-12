@@ -7,7 +7,7 @@ Tổng Cộng 1500$
 
 • LRosario ??$ làm xem bay - không trả lời, chắc không chịu làm
 • shontoloyo??? cho làm nhân vật xe <-- chưa hỏi người này
-
+• Pascal Deraed cho thiết kế xe bay
 
 ## Kết Xuất ở http://render.st
 **• 6 giờ/bức ảnh x 24 bức ảnh/giây x 60 giây = 6 giờ/bức ảnh x 1440 bức ảnh = 8640 giờ**
