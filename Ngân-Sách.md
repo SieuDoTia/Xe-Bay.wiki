@@ -6,7 +6,9 @@ Tổng Cộng 1500$
  - trả 64,52€ rồi (2016-11-20)  2500 bàt
 
 • LRosario ??$ làm xem bay - không trả lời, chắc không chịu làm
+
 • shontoloyo??? cho làm nhân vật xe <-- chưa hỏi người này
+
 • Pascal Deraed cho thiết kế xe bay
 
 ## Kết Xuất ở http://render.st
