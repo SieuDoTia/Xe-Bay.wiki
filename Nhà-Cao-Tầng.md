@@ -14,8 +14,8 @@ Vela2
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Thành Phố.jpg)
 Thành Phố
 
-![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/NhàXanh.jpg)
-NhàXanh
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/NhàXanh_2.jpg)
+NhàXanh_2
 
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/NhàCaoTầng29.jpg)
 NhàCaoTầng29
