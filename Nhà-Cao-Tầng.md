@@ -1,11 +1,25 @@
 Các nhà cao tầng từ họa si MarcoD:
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/SciFi_3x.jpg)
+SciFi_3x
+
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/ProvaLondon.jpg)
+ProvaLondon
+
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Vela2.jpg)
+Vela2
+
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/มหานคร.jpg)
+มหานคร
+
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/ThànhPhố.jpg)
+ThànhPhố
+
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/NhàXanh.jpg)
+NhàXanh
+
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/NhàCaoTầng29.jpg)
+NhàCaoTầng29
+
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/C1_Đêm.png)
 C1_Đêm
 
@@ -14,4 +28,3 @@ C2_Đêm
 
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/C3_Đêm.png)
 C3_Đêm
-
