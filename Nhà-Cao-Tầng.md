@@ -36,4 +36,13 @@ Tháp_17
 Tháp_18
 
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/TòaCaoTầng_32.jpg)
-Tháp_18TòaCaoTầng_32
+TòaCaoTầng_32
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/SciFi_1.jpg)
+SciFi_1
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/SciFi_6.jpg)
+SciFi_6
+
+
+
