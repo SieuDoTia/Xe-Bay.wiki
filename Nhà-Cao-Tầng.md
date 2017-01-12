@@ -61,3 +61,6 @@ SciFi_7
 
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tập_Tòa_4.png)
 Tập_Tòa_4
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/QuảngPantheon_24.jpg)
+QuảngPantheon_24
