@@ -44,7 +44,19 @@ SciFi_1
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/SciFi_2.png)
 SciFi_2
 
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/SciFi_3.png)
+SciFi_3
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/SciFi_4.png)
+SciFi_4
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/SciFi_5.png)
+SciFi_5
+
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/SciFi_6.png)
 SciFi_6
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/SciFi_7.png)
+SciFi_7
 
 
