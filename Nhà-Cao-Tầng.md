@@ -59,4 +59,5 @@ SciFi_6
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/SciFi_7.png)
 SciFi_7
 
-
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tập_Tòa_4.png)
+Tập_Tòa_4
