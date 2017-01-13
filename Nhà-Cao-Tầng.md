@@ -29,6 +29,9 @@ C2_Đêm
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/C3_Đêm.png)
 C3_Đêm
 
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tháp_16.jpg)
+Tháp_16
+
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tháp_17.jpg)
 Tháp_17
 
