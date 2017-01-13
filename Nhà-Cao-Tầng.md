@@ -67,3 +67,6 @@ Tập_Tòa_4
 
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/QuảngPantheonUP_24.jpg)
 QuảngPantheonUP_24
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/NhàMáy_19.jpg)
+NhàMáy_19
