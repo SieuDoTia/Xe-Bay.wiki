@@ -1,4 +1,4 @@
-Các nhà cao tầng từ họa si MarcoD:
+Các tòa cao tầng từ họa sĩ MarcoD:
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/SciFi_3x.jpg)
 SciFi_3x
 
