@@ -70,3 +70,6 @@ QuảngPantheonUP_24
 
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/NhàMáy_19.jpg)
 NhàMáy_19
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/TòaNhàCaoTầng_33.jpg)
+TòaNhàCaoTầng_33
