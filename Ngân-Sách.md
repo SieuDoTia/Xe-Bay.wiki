@@ -11,6 +11,10 @@ Tổng Cộng 1500$
 
 • Pascal Deraed cho thiết kế xe bay
 
+## Kết Xuất xài Brenda và dịch vụ AWS
+
+Rẻ hơn RenderSt: https://github.com/jamesyonan/brenda
+
 ## Kết Xuất ở http://render.st
 **• 6 giờ/bức ảnh x 24 bức ảnh/giây x 60 giây = 6 giờ/bức ảnh x 1440 bức ảnh = 8640 giờ**
 
