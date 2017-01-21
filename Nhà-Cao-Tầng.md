@@ -73,3 +73,9 @@ NhàMáy_19
 
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/TòaCaoTầng_33.jpg)
 TòaCaoTầng_33
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tháp_34.jpg)
+Tháp_34
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tháp_35.jpg)
+Tháp_35
