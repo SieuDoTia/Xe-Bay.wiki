@@ -79,3 +79,6 @@ Tháp_34
 
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tháp_35.jpg)
 Tháp_35
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tháp_36.jpg)
+Tháp_36
