@@ -83,5 +83,14 @@ Tháp_35
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tháp_36.jpg)
 Tháp_36
 
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tòa_Cao_Tầng_37.jpg)
+Tòa_Cao_Tầng_37
+
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Cine_38.jpg)
 Cine_38
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Cine_39.jpg)
+Cine_39
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tòa_Cao_Tầng_40.jpg)
+Tòa_Cao_Tầng_40
