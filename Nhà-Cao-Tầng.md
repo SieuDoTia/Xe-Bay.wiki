@@ -99,6 +99,5 @@ Tòa_Cao_Tầng_40
 Tòa_Cao_Tầng_41
 
 
-![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tòa_Cao_Tầng_43_đôi
-.jpg)
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tòa_Cao_Tầng_43_đôi.jpg)
 Tòa_Cao_Tầng_43_đôi
