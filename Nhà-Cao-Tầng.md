@@ -98,6 +98,11 @@ Tòa_Cao_Tầng_40
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tòa_Cao_Tầng_41.jpg)
 Tòa_Cao_Tầng_41
 
-
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tòa_Cao_Tầng_43_đôi.jpg)
 Tòa_Cao_Tầng_43_đôi
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tòa_Cao_Tầng_Hoa_Sen_44_đôi.jpg)
+Tòa_Cao_Tầng_Hoa_Sen_44_đôi
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tòa_Rắn_45.jpg)
+Tòa_Rắn_45
