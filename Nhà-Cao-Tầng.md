@@ -106,3 +106,6 @@ Tòa_Cao_Tầng_Hoa_Sen_44_đôi
 
 ![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tòa_Rắn_45.jpg)
 Tòa_Rắn_45
+
+![Ba nhà cao tầng đầu tiên](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Tháp_Hoa_Sen_44.jpg)
+Tháp_Hoa_Sen_44
