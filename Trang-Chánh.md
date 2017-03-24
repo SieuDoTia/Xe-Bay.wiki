@@ -39,4 +39,4 @@ Xem thử nếu bạn có thể được hiễu câu chuyện này:
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/16.png)
 
 Một Kiểu Làm Nước Sơn Xe:
-![](https://github.com/SieuDoTia/Xe-Bay/blob/master/NướcSơnXe.png)
+![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Nước_Sơn_Xe.png)
