@@ -5,3 +5,6 @@ Nhà_Cao_Tầng_49_50
 
 ![Nhà_Cao_Tầng_51](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Nhà_Cao_Tầng_51.jpg)
 Nhà_Cao_Tầng_51
+
+![Cine_51](https://github.com/SieuDoTia/Xe-Bay/blob/master/NhaCaoTang/Cine_52.jpg)
+Cine_52
