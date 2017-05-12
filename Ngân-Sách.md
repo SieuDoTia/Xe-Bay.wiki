@@ -11,6 +11,8 @@ Tổng Cộng 1500$
 
 • Pascal Deraed cho thiết kế xe bay
 
+• Có lẻ thuê Xưởng Weybec thiết kế các xe bay: http://www.weybec.com/contact/
+
 ## Kết Xuất xài Brenda và dịch vụ AWS
 
 Rẻ hơn RenderSt: https://github.com/jamesyonan/brenda
