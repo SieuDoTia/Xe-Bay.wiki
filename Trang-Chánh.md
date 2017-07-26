@@ -6,7 +6,7 @@ Chất lượng video ở trên không tốt mấy, xem ảnh ví dụ ở dư�
 
 Kiểu tôi làm có một chiếc xe bay dũ xe bạn đi coi phim và cuộc phiêu lưu bay đến nơi chiếu phim.
 
-Có bài dạy làm nhân vật xe kiểu Pixar ở đẫy:
+## Bài làm nhân vật xe kiểu Pixar:
 https://www.youtube.com/watch?v=PMf6PjVXRtc
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/DạyLàmTàuNgầmPixar.png)
 
@@ -41,5 +41,5 @@ Xem thử nếu bạn có thể được hiễu câu chuyện này:
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/15.png)
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Kich-Hoa/16.png)
 
-Một Kiểu Làm Nước Sơn Xe:
+## Nước Sơn Xe:
 ![](https://github.com/SieuDoTia/Xe-Bay/blob/master/Nước_Sơn_Xe.png)
